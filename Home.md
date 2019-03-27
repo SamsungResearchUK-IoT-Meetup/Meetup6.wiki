@@ -26,7 +26,7 @@ News items:
 
 Fun Project Work
 
-The fun projects is on Gitbub, we now have a HLD  and people can track and get involved in tasks on our KANBAN. This is still a WIP. In case anyone has forgotten we have a ‘challenge’ to build a sensor farm in the building connecting to IoT gateways based on the Mozilla IoT Gateway. Data from the farm will be pipelined into the AI groups systems.
+The fun projects is on Gitbub, we now have a [HLD](https://github.com/SamsungResearchUK-IoT-Meetup/projects/wiki/High-Level-Design)  and people can track and get involved in tasks on our [KANBAN](https://github.com/SamsungResearchUK-IoT-Meetup/projects/projects/1). This is still a WIP. In case anyone has forgotten we have a ‘challenge’ to build a sensor farm in the building connecting to IoT gateways based on the [Mozilla IoT Gateway](https://iot.mozilla.org/gateway/). Data from the farm will be pipelined into the AI groups systems.
 
 Challenges I see in the coming year will be to get our ‘stuff’ onto a PCB, we seem to be lacking people with ‘physical’ PCB building and design! :-/ …
 
