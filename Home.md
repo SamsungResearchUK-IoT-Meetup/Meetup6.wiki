@@ -14,10 +14,10 @@ I’d like to encourage practitioners to bring their own laptops – this worksh
 ## Part one (4:00 – 4:20)
 
 News items:
-•	The new gateway is up! But we need to make this a self-starting linux service! Anyone want to do this?  
-•	Gerber files, schematics and example files have just been released for the IoT 2.0 Micropython controllers! ( http://pybd.io/ )
-•	A quick walk through of A-Frame to build Augmented Reality into html pages.
-•	A ‘new slot’ will appear in our meetup. 30 minute presentation open to anyone to present a tech piece. First person to participate will be Nadeem in April meetup on his driver for the ESP board to interact with the temperature sensor.
+* The new gateway is up! But we need to make this a self-starting linux service! Anyone want to do this?
+* Gerber files, schematics and example files have just been released for the IoT 2.0 Micropython controllers! ( http://pybd.io/ )
+* A quick walk through of A-Frame to build Augmented Reality into html pages.
+* A ‘new slot’ will appear in our meetup. 30 minute presentation open to anyone to present a tech piece. First person to participate will be Nadeem in April meetup on his driver for the ESP board to interact with the temperature sensor.
 
 
  
